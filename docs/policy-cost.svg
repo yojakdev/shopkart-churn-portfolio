@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="278" viewBox="0 0 720 278" role="img" aria-labelledby="title desc">
+  <title id="title">Modeled outreach cost by policy</title>
+  <desc id="desc">Alert everyone has the lowest estimated cost on the synthetic holdout, followed by the model at 0.10.</desc>
+  <rect width="720" height="278" rx="14" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#172033">
+    <text x="24" y="36" font-size="21" font-weight="700">Modeled cost by outreach policy</text>
+    <text x="24" y="59" font-size="13" fill="#475569">Synthetic test set · 300 customers · lower is better</text>
+    <text x="24" y="102" font-size="14">No outreach</text>
+    <rect x="160" y="85" width="390" height="24" rx="4" fill="#64748b"/>
+    <text x="560" y="102" font-size="14" font-weight="600">₹1,99,800</text>
+    <text x="24" y="144" font-size="14">Model at 0.50</text>
+    <rect x="160" y="127" width="187" height="24" rx="4" fill="#64748b"/>
+    <text x="357" y="144" font-size="14" font-weight="600">₹95,850</text>
+    <text x="24" y="186" font-size="14">Model at 0.10</text>
+    <rect x="160" y="169" width="60" height="24" rx="4" fill="#2563eb"/>
+    <text x="230" y="186" font-size="14" font-weight="600">₹30,750</text>
+    <text x="24" y="228" font-size="14">Alert everyone</text>
+    <rect x="160" y="211" width="55" height="24" rx="4" fill="#0f766e"/>
+    <text x="225" y="228" font-size="14" font-weight="600">₹28,350</text>
+  </g>
+</svg>
